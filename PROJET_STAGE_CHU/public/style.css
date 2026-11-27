@@ -1,0 +1,158 @@
+/* Structure globale */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    display: flex;
+}
+
+/* Sidebar à gauche */
+.sidebar {
+    width: 200px;
+    background-color: #5272f0; /* Couleur bleue de votre menu */
+    min-height: 100vh;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 20px 0;
+}
+
+.sidebar .logo {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar nav a.menu {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 5px;
+    transition: background 0.3s;
+}
+
+.sidebar nav a.menu:hover,
+.sidebar nav a.menu.active {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.sidebar nav a.menu i {
+    margin-right: 12px;
+    width: 20px;
+    text-align: center;
+}
+
+/* Contenu principal décalé vers la droite pour laisser la place à la sidebar */
+.content {
+    margin-left: 260px;
+    flex: 1;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+/* En-tête */
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.doctor {
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    gap: 12px;
+}
+
+.doctor i {
+    font-size: 16px;
+    color: #3b5bdb;
+    background: #eef2ff;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.doctor div {
+    display: flex;
+    flex-direction: column;
+}
+
+.doctor strong {
+    font-size: 14px;
+    color: #333;
+}
+
+.doctor span {
+    font-size: 12px;
+    color: #777;
+}
+
+/* Filtres et tableau */
+.filter-container {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.table-container {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+.filter-container {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    flex-wrap: wrap;
+}
+
+.filter-container .search-box input,
+.filter-container .date-box input,
+.filter-container .status-box select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.btn-ajouter {
+    background-color: #3b5bdb;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 500;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
